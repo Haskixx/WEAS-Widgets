@@ -318,7 +318,7 @@ class SupabaseClient(private val context: Context) {
                     if (photoUrl.isNotBlank()) {
                         if (prev?.photoUrl != photoUrl || !goalThumbFile(context).exists()) {
                             downloadRoundedThumb(photoUrl, goalThumbFile(context))
-                        }
+                        } else Unit
                     } else {
                         goalThumbFile(context).delete()
                     }
