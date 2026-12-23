@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="weas_bg">#FFF8F9</color>
+    <color name="weas_card_bg">#FFFFFF</color>
+    <color name="weas_rose">#F8D1D4</color>
+    <color name="weas_rose_soft">#FDF1F2</color>
+    <color name="weas_rose_border">#ECC0C4</color>
+    <color name="weas_rose_dark">#C97B84</color>
+    <color name="weas_rose_text">#7A3B44</color>
+    <color name="weas_text_primary">#3D2C2E</color>
+    <color name="weas_text_secondary">#8C6F73</color>
+    <color name="weas_divider">#F3E7E9</color>
+
+    <color name="battery_high">#6BA37A</color>
+    <color name="battery_mid">#E5A93C</color>
+    <color name="battery_low">#E07A7F</color>
+
+    <color name="btn_rose_bg">#F8D1D4</color>
+    <color name="btn_rose_border">#ECC0C4</color>
+    <color name="btn_rose_text">#7A3B44</color>
+
+    <color name="btn_blue_bg">#D6E6F5</color>
+    <color name="btn_blue_border">#BED6EC</color>
+    <color name="btn_blue_text">#355573</color>
+
+    <color name="btn_green_bg">#D8EEDB</color>
+    <color name="btn_green_border">#BFE0C4</color>
+    <color name="btn_green_text">#366140</color>
+
+    <color name="btn_yellow_bg">#FBF0C9</color>
+    <color name="btn_yellow_border">#EFE0A8</color>
+    <color name="btn_yellow_text">#755D1E</color>
+</resources>

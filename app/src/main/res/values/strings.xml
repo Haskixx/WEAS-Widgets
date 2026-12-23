@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">WEAS Widgets</string>
+    <string name="widget_days_label">Дни вместе (2×1)</string>
+    <string name="widget_mood_label">Настроение (2×2)</string>
+    <string name="widget_battery_label">Заряд партнёра (2×1)</string>
+    <string name="widget_goal_label">Ближайшая цель (2×2)</string>
+    <string name="widget_buttons_label">Быстрые кнопки (2×2)</string>
+</resources>

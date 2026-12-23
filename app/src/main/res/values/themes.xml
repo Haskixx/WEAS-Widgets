@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.WeasWidgets" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/weas_rose_dark</item>
+        <item name="colorPrimaryVariant">@color/weas_rose_text</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">@color/weas_rose</item>
+        <item name="colorOnSecondary">@color/weas_text_primary</item>
+        <item name="android:statusBarColor">@color/weas_bg</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>
